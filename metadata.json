@@ -1,0 +1,6 @@
+{
+  "name": "Clearledger — Personal Finance Tracker",
+  "description": "High-scale personal finance ledger tracking 70,000 transactions with resilient async external API fetching, deterministic fallbacks, strict sanitization, and measured timing budgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
